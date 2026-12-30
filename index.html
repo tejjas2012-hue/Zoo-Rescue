@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            *{
+                margin: 0px;
+                padding: 0px;                
+            }
+            body{
+                font-family: Arial, sans-serif;
+            }
+            #fixed{
+                background-color: darkgreen;
+                color: white;
+                text-align: center;
+                height: 60px;
+                width: 100%;
+                position: fixed;
+                top: 0px;
+            }
+            h2{
+                color: darkgreen;
+            }
+            .Animal{
+                border: 2px solid darkgreen;
+                width: 100px;
+                height: 50px;
+                margin-top: 30px;
+            }
+            .moved{
+                border: 2px solid darkgreen;
+                width: 100px;
+                height: 50px;
+                margin-top: 30px;
+                background-color: aqua;
+                position: relative;
+                left: 30px;
+            }
+            #card{
+                border: 2px solid green;
+                height: 60px;
+                width: 90px;
+                border-radius: 20px;
+                text-align: center;
+                position: absolute; 
+                
+                
+            }
+            #tag{
+                border: 2px solid gold;
+                height: 30px;
+                width: 50px;
+                border-radius: 15px;
+                text-align: center;
+                position: absolute;
+                left: 70px;
+            }
+            #Sticky{
+                background-color: darkgreen;
+                height: 50px;
+                color: white;
+                text-align: center;
+                font-size: 40px;
+                position: sticky;
+                top: 0px;
+            }
+    </style>
+</head>
+
+<body>
+    <div id="fixed">
+        <h1>Animal Rescue Alert</h1>
+    </div> <br> <br> <br> <br>
+    <h2>Static Positioning</h2>
+    <div class="Animal">
+        <p>Lion</p>
+    </div>
+    <div class="Animal">
+        <p>Tiger</p>
+    </div>
+    <div class="Animal">
+        <p>Gorrila</p>
+    </div>
+    <h2>Relative Positioning</h2>
+    <div class="Animal">
+        <p>Tiger - Resting</p>
+    </div>
+    <div class="moved">
+        <p>Koila - Running away</p>
+    </div>
+    <div class="Animal">
+        <p>Deer - sleeping</p>
+    </div>
+    <h2>Absolute Positioning</h2>
+    <div id="card">Panda</div>
+    <div id="tag">Safe</div> <br> <br> <br> <br>
+    <h2>fixed Positioning</h2>
+    <p>The green rescue alert at the top stays fixed even when you scroll</p>
+    <h2>Sticky Positioning</h2>
+    <div id="Sticky">Rescue Zone</div>
+    <div class="Animal">
+        <p>Lion</p>
+    </div>
+    <div class="Animal">
+        <p>Tiger - Observation</p>
+    </div>
+    <div class="Animal">
+        <p>Deer - Released</p>
+    </div>
+    <div class="Animal">
+        <p>Owl - Night care
+</p>
+    </div>
+    <div class="Animal">
+        <p>Turtle - Shell treatment
+</p>
+    </div>
+    <div class="Animal">
+        <p>Rabbit - Healthy
+</p>
+    </div>
+    <h2>Top, right , bottom</h2>
+    Use top, right, bottom, and left to control where positioned elements appear.
+    
+</body>
+
+</html>
